@@ -14,13 +14,14 @@
 a{color:inherit}.wrap{max-width:760px;margin:0 auto;padding-inline:16px}
 .bar{background:var(--board);color:var(--board-ink)}.bar .wrap{max-width:1120px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px}
 .badge{display:inline-flex;background:#fff;border-radius:8px;padding:5px 12px 5px 8px}.badge img{height:28px;width:auto;display:block}
-.bar nav{display:flex;gap:16px;font-size:14px}.bar nav a{text-decoration:none;opacity:.9}
+.bar nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;font-size:14px}.bar nav a{text-decoration:none;opacity:.9}
 article{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:28px clamp(18px,4vw,44px);margin-block:28px}
 .crumb{font-size:13px;color:var(--muted)}.crumb a{text-decoration:none}
 h1,h2,h3{font-family:var(--serif);line-height:1.3;text-wrap:balance}h1{font-size:clamp(28px,4.4vw,38px);margin:10px 0 6px}
 h2{font-size:24px;margin:36px 0 10px;padding-top:6px;border-top:1px solid var(--line)}h3{font-size:19px;margin:24px 0 6px}
 .meta{font-size:13px;color:var(--muted)}p,ul,ol{margin:0 0 16px}li{margin-bottom:6px}strong{color:var(--ink)}
 .cta{margin:32px 0 4px;padding:20px;border-radius:10px;background:var(--board);color:var(--board-ink)}
+.cta .vers{margin:12px 0 0;font-size:14px;opacity:.95}.cta .vers a{display:inline;margin:0;background:none;padding:0;color:inherit;font-weight:400;text-decoration:underline}
 .cta a{display:inline-block;margin-top:10px;background:var(--pen);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700}
 .list{list-style:none;padding:0}.list li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:12px}
 .list a{font:700 19px/1.4 var(--serif);text-decoration:none}.list p{margin:6px 0 0;color:var(--muted);font-size:15px}
@@ -28,11 +29,11 @@ footer{font-size:13px;color:var(--muted);padding-block:24px 40px}.soc{display:fl
 .soc a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;background:var(--paper);color:var(--ink)}
 .soc a.line{background:#05843a;border-color:#05843a;color:#fff;font-weight:600}</style></head><body>
 <header class="bar"><div class="wrap"><a class="badge" href="/" aria-label="ESLBox 首頁"><img src="/eslbox-logo.svg" alt="ESLBox" width="103" height="28"></a>
-<nav aria-label="網站導覽"><a href="/blog/">教學文章</a><a href="/#buy">免費試用</a></nav></div></header><main class="wrap"><h1 style="margin-top:28px">教學文章</h1>
-<p class="meta">給英文老師的出題、複習與備考方法。</p>
-<ul class="list"><li><a href="/blog/cambridge-yle-vocabulary-quiz-maker.html">劍橋 YLE 單字測驗卷怎麼快速製作？Starters、Movers、Flyers 單字考卷 10 秒出好</a><p>要幫學生準備劍橋兒童英語認證（YLE）單字，卻每次都要自己打單字表、排考卷、對答案？本文整理 YLE 三個級數的單字量、單字小考的出題重點，以及用 ESLBox 英檢詞彙測驗生成器（vocab-quiz-maker）10 秒產生題目卷與答案卷的做法。</p><p class="meta">2026-11-19</p></li>
-<li><a href="/blog/choose-vocab-quiz-software.html">英文單字考卷軟體怎麼挑？老師可以先看的 5 個檢查點</a><p>想找工具幫忙出英文單字考卷，卻不知道怎麼比較？整理英文老師挑選單字考卷軟體時可以先看的 5 個檢查點：字彙是否內建、有沒有答案卷、版面能不能印、資料放哪裡、怎麼收費。</p><p class="meta">2026-11-28</p></li>
+<nav aria-label="網站導覽"><a href="/blog/">教學文章</a><a href="/samples/">考卷範本</a><a href="/#buy">免費試用</a></nav></div></header><main class="wrap"><h1 style="margin-top:28px">教學文章</h1>
+<p class="meta">給英文老師的出題、複習與備考方法。各版本介紹：<a href="/style/">STYLE</a> · <a href="/yle/">劍橋 YLE</a> · <a href="/gept/">全民英檢</a> · <a href="/samples/">免費考卷範本</a></p>
+<ul class="list"><li><a href="/blog/choose-vocab-quiz-software.html">英文單字考卷軟體怎麼挑？老師可以先看的 5 個檢查點</a><p>想找工具幫忙出英文單字考卷，卻不知道怎麼比較？整理英文老師挑選單字考卷軟體時可以先看的 5 個檢查點：字彙是否內建、有沒有答案卷、版面能不能印、資料放哪裡、怎麼收費。</p><p class="meta">2026-11-28</p></li>
 <li><a href="/blog/vocab-quiz-time-saving.html">補習班老師出單字考卷太花時間？三個省時做法</a><p>補習班英文老師每週要出好幾個班的單字小考，打單字、排版、做答案卷常常花掉一個晚上。整理三個省時做法：固定範圍、固定版面、交給工具，並附一週出題流程。</p><p class="meta">2026-11-28</p></li>
+<li><a href="/blog/cambridge-yle-vocabulary-quiz-maker.html">劍橋 YLE 單字測驗卷怎麼快速製作？Starters、Movers、Flyers 單字考卷 10 秒出好</a><p>要幫學生準備劍橋兒童英語認證（YLE）單字，卻每次都要自己打單字表、排考卷、對答案？本文整理 YLE 三個級數的單字量、單字小考的出題重點，以及用 ESLBox 英檢詞彙測驗生成器（vocab-quiz-maker）10 秒產生題目卷與答案卷的做法。</p><p class="meta">2026-11-19</p></li>
 <li><a href="/blog/gept-elementary-vocabulary-range-review-plan.html">全民英檢初級單字範圍整理：老師如何分階段安排複習</a><p>全民英檢初級單字範圍有多大？ESLBox 收錄的初級字彙為 2,216 字。本文整理老師可直接照做的分段方式、一份 20 題小考的配題比例，以及一週複習流程，讓單字複習不再從頭背到尾。</p><p class="meta">2026-10-30</p></li>
 <li><a href="/blog/junior-high-english-vocab-memorization.html">國中英文單字背誦方法：帶學生有效記單字的 6 個步驟</a><p>國中英文單字怎麼背？整理 6 個老師可以直接照做的步驟：分組少量給字、先唸再拼、放進句子、每天小考、一週複習安排、收回錯字再考，並附 20 題小考配題範例。</p><p class="meta">2026-10-28</p></li>
 <li><a href="/blog/vocab-quiz-tips.html">單字小考怎麼出題？老師實用的 5 個出題原則與範例</a><p>單字小考怎麼出題？整理 5 個英文老師可以直接照做的出題原則：先定範圍、題型單一、題數剛好、新舊字混搭、題目卷與答案卷一起準備，並附 20 題配題與一週複習範例。</p><p class="meta">2026-10-27</p></li></ul></main>
